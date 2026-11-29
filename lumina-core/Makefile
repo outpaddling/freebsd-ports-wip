@@ -1,7 +1,5 @@
 PORTNAME=	lumina-core
-DISTVERSIONPREFIX=	v
-DISTVERSION=	1.6.2-244
-DISTVERSIONSUFFIX=	-g864fad6b
+DISTVERSION=	${LUMINA_VERSION}
 CATEGORIES=	wip x11
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -62,4 +60,5 @@ post-extract:
 post-install:
 	${FIND} ${STAGEDIR}${PREFIX}/share -name "ecp.*" -delete
 
+.include "${.CURDIR}/version.mk"
 .include <bsd.port.mk>
