@@ -1,4 +1,4 @@
---- core/lumina-desktop/src-screensaver/LScreenSaver.cpp.orig	2026-04-15 11:46:29 UTC
+--- core/lumina-desktop/src-screensaver/LScreenSaver.cpp.orig	2026-11-28 00:23:02 UTC
 +++ core/lumina-desktop/src-screensaver/LScreenSaver.cpp
 @@ -27,7 +27,7 @@ LScreenSaver::LScreenSaver() : QWidget(0,Qt::BypassWin
  	LOCKER->hide();
