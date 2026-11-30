@@ -1,6 +1,5 @@
 PORTNAME=	lumina-fm
-DISTVERSIONPREFIX=	v
-DISTVERSION=	1.6.2
+DISTVERSION=	${LUMINA_VERSION}
 CATEGORIES=	wip deskutils
 
 MAINTAINER=	lbartoletti@FreeBSD.org
@@ -9,22 +8,15 @@ WWW=		https://lumina-desktop.org/
 
 LICENSE=	BSD3CLAUSE
 
-USES=		compiler:c++11-lang desktop-file-utils gl qmake qt:5
-USE_QT=		buildtools:build concurrent core gui imageformats \
-		multimedia network svg widgets x11extras
+USES=		cmake compiler:c++11-lang desktop-file-utils gl qt:6
+# FIXME: Prune this
+USE_QT=		5compat base declarative imageformats multimedia svg tools:build translations
 USE_GL=		gl
 USE_GITHUB=	yes
 GH_ACCOUNT=	lumina-desktop
 GH_PROJECT=	lumina
 
-OPTIONS_DEFINE=		NLS
-OPTIONS_SUB=		yes
+WRKSRC_SUBDIR=	src-qt6/desktop-utils/${PORTNAME}
 
-NLS_USE=	QT=linguist_build
-NLS_QMAKE_ON=	CONFIG+=WITH_I18N
-
-CONFLICTS_INSTALL=	lumina-1.2.*
-
-WRKSRC_SUBDIR=	src-qt5/desktop-utils/${PORTNAME}
-
+.include "${.CURDIR}/../lumina-core/version.mk"
 .include <bsd.port.mk>
