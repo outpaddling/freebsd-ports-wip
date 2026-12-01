@@ -34,7 +34,9 @@ bin/lumina-xconfig
 bin/start-lumina-desktop
 %%QT_PLUGINDIR%%/platformthemes/liblthemeengine.so
 %%QT_PLUGINDIR%%/styles/liblthemeengine-style.so
+@mode 4511
 sbin/lumina-checkpass
+@mode
 share/applications/lcc-autostart.desktop
 share/applications/lcc-bluetooth.desktop
 share/applications/lcc-compositor.desktop
