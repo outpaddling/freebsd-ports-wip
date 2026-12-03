@@ -103,7 +103,6 @@ sbin/auto-install-base-components
 sbin/auto-install-linux_base
 sbin/auto-install-packages
 sbin/auto-install-pkgsrc-tree
-sbin/auto-ipfw-gateway-setup
 sbin/auto-ipmi-install
 sbin/auto-ipmi-passwd
 sbin/auto-ipmi-remote-access
@@ -222,6 +221,10 @@ share/man/man8/auto-idrac-config.8.gz
 share/man/man8/auto-image2dev.8.gz
 share/man/man8/auto-install-base-components.8.gz
 share/man/man8/auto-install-linux_base.8.gz
+share/man/man8/auto-install-packages.8.gz
+share/man/man8/auto-install-pkgsrc-tree.8.gz
+share/man/man8/auto-ipmi-install.8.gz
+share/man/man8/auto-ipmi-passwd.8.gz
 share/man/man8/auto-ldap-client-setup.8.gz
 share/man/man8/auto-ldap-lookup.8.gz
 share/man/man8/auto-lock-local-pw.8.gz
