@@ -238,6 +238,7 @@ share/man/man8/auto-ly-enable.8.gz
 share/man/man8/auto-mark-install-from-source.8.gz
 share/man/man8/auto-mark-package-critical.8.gz
 share/man/man8/auto-mount-any.8.gz
+share/man/man8/auto-mount-noautos.8.gz
 share/man/man8/auto-network-config.8.gz
 share/man/man8/auto-network-manager.8.gz
 share/man/man8/auto-network-restart.8.gz
