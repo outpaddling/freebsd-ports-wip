@@ -1,6 +1,6 @@
 PORTNAME=	desktop-installer
-DISTVERSION=	1.3.1-24
-DISTVERSIONSUFFIX=	-gdfddf75
+DISTVERSION=	1.3.1-26
+DISTVERSIONSUFFIX=	-gfbeaf36
 CATEGORIES=	wip sysutils
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -22,8 +22,8 @@ NO_ARCH=	yes
 do-install:
 	${INSTALL_SCRIPT} ${WRKSRC}/`uname`/${PORTNAME} ${STAGEDIR}${PREFIX}/sbin
 	${INSTALL_SCRIPT} ${WRKSRC}/Scripts/battery-shutdown.sh ${STAGEDIR}${PREFIX}/sbin
-	${INSTALL_MAN} ${WRKSRC}/`uname`/${PORTNAME}.man \
-		${STAGEDIR}${PREFIX}/share/man/man1/${PORTNAME}.1
+	${INSTALL_MAN} ${WRKSRC}/`uname`/${PORTNAME}.8 \
+		${STAGEDIR}${PREFIX}/share/man/man8
 	@${MKDIR} ${STAGEDIR}${DATADIR}
 	cd ${WRKSRC}/Common && ${COPYTREE_SHARE} . ${STAGEDIR}${DATADIR}
 	cd ${WRKSRC}/`uname` && ${COPYTREE_SHARE} XDM ${STAGEDIR}${DATADIR}

@@ -24,4 +24,4 @@ sbin/desktop-installer
 %%DATADIR%%/XFCE4/xinitrc
 %%DATADIR%%/Xdefaults-xterm
 %%DATADIR%%/battery-shutdown.cron
-share/man/man1/desktop-installer.1.gz
+share/man/man8/desktop-installer.8.gz
