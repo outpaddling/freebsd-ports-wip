@@ -229,6 +229,7 @@ share/man/man8/auto-ipmi-remote-access.8.gz
 share/man/man8/auto-ipmi-remote-power.8.gz
 share/man/man8/auto-ipmi-remote-status.8.gz
 share/man/man8/auto-krb-auth-setup.8.gz
+share/man/man8/auto-last-update.8.gz
 share/man/man8/auto-ldap-client-setup.8.gz
 share/man/man8/auto-ldap-lookup.8.gz
 share/man/man8/auto-lock-local-pw.8.gz
