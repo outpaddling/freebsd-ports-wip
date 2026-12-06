@@ -1,7 +1,6 @@
 bin/auto-append-line
 bin/auto-ask
 bin/auto-backup-file
-bin/auto-check-ports-branch
 bin/auto-clean-pkgsrc
 bin/auto-dreckly-clean
 bin/auto-dreckly-delete-all
@@ -153,6 +152,7 @@ sbin/auto-set-sysctl
 sbin/auto-set-umask
 sbin/auto-sound-driver-setup
 sbin/auto-su+j-toggle
+sbin/auto-sync-ports-branch
 sbin/auto-sync-pxe-root-pw
 sbin/auto-sys-manager
 sbin/auto-transfer-pw
@@ -186,7 +186,10 @@ share/man/man8/auto-adduser.8.gz
 share/man/man8/auto-admin-banner.8.gz
 share/man/man8/auto-admin.8.gz
 share/man/man8/auto-amend-fstab.8.gz
+share/man/man8/auto-append-line.8.gz
+share/man/man8/auto-ask.8.gz
 share/man/man8/auto-autofs-nfs-setup.8.gz
+share/man/man8/auto-backup-file.8.gz
 share/man/man8/auto-change-group-gid.8.gz
 share/man/man8/auto-change-group-ownership.8.gz
 share/man/man8/auto-change-login-class.8.gz
@@ -275,6 +278,7 @@ share/man/man8/auto-set-sysctl.8.gz
 share/man/man8/auto-set-umask.8.gz
 share/man/man8/auto-sound-driver-setup.8.gz
 share/man/man8/auto-su+j-toggle.8.gz
+share/man/man8/auto-sync-ports-branch.8.gz
 share/man/man8/auto-sync-pxe-root-pw.8.gz
 share/man/man8/auto-sys-manager.8.gz
 share/man/man8/auto-transfer-pw.8.gz
