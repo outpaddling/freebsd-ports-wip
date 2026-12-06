@@ -1,7 +1,6 @@
 bin/auto-append-line
 bin/auto-ask
 bin/auto-backup-file
-bin/auto-clean-pkgsrc
 bin/auto-dreckly-clean
 bin/auto-dreckly-delete-all
 bin/auto-dreckly-dir
@@ -207,6 +206,7 @@ share/man/man8/auto-devd-mount-setup.8.gz
 share/man/man8/auto-disable-host-key-prompt.8.gz
 share/man/man8/auto-disable-service.8.gz
 share/man/man8/auto-disable-tcp-timestamps.8.gz
+share/man/man8/auto-dreckly-setup.8.gz
 share/man/man8/auto-enable-autologout.8.gz
 share/man/man8/auto-enable-passwdqc.8.gz
 share/man/man8/auto-enable-service.8.gz
