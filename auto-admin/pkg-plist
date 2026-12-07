@@ -10,7 +10,6 @@ bin/auto-dreckly-prefix
 bin/auto-dreckly-remote-x11
 bin/auto-dreckly-setup
 bin/auto-dreckly-update
-bin/auto-dreckly-wip-checkout
 bin/auto-fastest-mirror
 bin/auto-fetch-install-media
 bin/auto-get-ip
@@ -210,11 +209,17 @@ share/man/man8/auto-dreckly-setup.8.gz
 share/man/man8/auto-enable-autologout.8.gz
 share/man/man8/auto-enable-passwdqc.8.gz
 share/man/man8/auto-enable-service.8.gz
+share/man/man8/auto-fastest-mirror.8.gz
+share/man/man8/auto-fetch-install-media.8.gz
 share/man/man8/auto-file-secure.8.gz
 share/man/man8/auto-filesys-manager.8.gz
 share/man/man8/auto-firewall-setup.8.gz
 share/man/man8/auto-fix-date.8.gz
 share/man/man8/auto-fusefs-install.8.gz
+share/man/man8/auto-get-ip.8.gz
+share/man/man8/auto-get-netmask-bits.8.gz
+share/man/man8/auto-get-netmask.8.gz
+share/man/man8/auto-get-network.8.gz
 share/man/man8/auto-gpu-setup.8.gz
 share/man/man8/auto-group-check.8.gz
 share/man/man8/auto-harden.8.gz
