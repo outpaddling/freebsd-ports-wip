@@ -18,7 +18,6 @@ bin/auto-get-netmask-bits
 bin/auto-get-network
 bin/auto-hex-to-octet
 bin/auto-image2dev
-bin/auto-insert-line
 bin/auto-install-media-distname
 bin/auto-localbase
 bin/auto-media-format
@@ -230,6 +229,7 @@ share/man/man8/auto-idrac-config.8.gz
 share/man/man8/auto-image2dev.8.gz
 share/man/man8/auto-install-base-components.8.gz
 share/man/man8/auto-install-linux_base.8.gz
+share/man/man8/auto-install-media-distname.8.gz
 share/man/man8/auto-install-packages.8.gz
 share/man/man8/auto-install-pkgsrc-tree.8.gz
 share/man/man8/auto-ipmi-install.8.gz
@@ -241,11 +241,13 @@ share/man/man8/auto-krb-auth-setup.8.gz
 share/man/man8/auto-last-update.8.gz
 share/man/man8/auto-ldap-client-setup.8.gz
 share/man/man8/auto-ldap-lookup.8.gz
+share/man/man8/auto-localbase.8.gz
 share/man/man8/auto-lock-local-pw.8.gz
 share/man/man8/auto-lock-user.8.gz
 share/man/man8/auto-ly-enable.8.gz
 share/man/man8/auto-mark-install-from-source.8.gz
 share/man/man8/auto-mark-package-critical.8.gz
+share/man/man8/auto-media-format.8.gz
 share/man/man8/auto-mount-any.8.gz
 share/man/man8/auto-mount-noautos.8.gz
 share/man/man8/auto-network-config.8.gz
