@@ -259,6 +259,8 @@ share/man/man8/auto-nfs-restart.8.gz
 share/man/man8/auto-nfs-server-setup.8.gz
 share/man/man8/auto-octet-to-hex.8.gz
 share/man/man8/auto-os-release.8.gz
+share/man/man8/auto-os-variant.8.gz
+share/man/man8/auto-ostype.8.gz
 share/man/man8/auto-passwd-user-expiration.8.gz
 share/man/man8/auto-physmem.8.gz
 share/man/man8/auto-pkg-latest.8.gz
