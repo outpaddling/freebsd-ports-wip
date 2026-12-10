@@ -48,7 +48,6 @@ bin/auto-software-manager
 bin/auto-ssh-authorize
 bin/auto-ssh-reverse-authorize
 bin/auto-update-manager
-bin/auto-update-pkgsrc
 bin/auto-using-dreckly
 bin/auto-using-pkgbase
 bin/auto-using-pkgsrc
@@ -261,6 +260,7 @@ share/man/man8/auto-octet-to-hex.8.gz
 share/man/man8/auto-os-release.8.gz
 share/man/man8/auto-os-variant.8.gz
 share/man/man8/auto-ostype.8.gz
+share/man/man8/auto-package-installed.8.gz
 share/man/man8/auto-passwd-user-expiration.8.gz
 share/man/man8/auto-physmem.8.gz
 share/man/man8/auto-pkg-latest.8.gz
