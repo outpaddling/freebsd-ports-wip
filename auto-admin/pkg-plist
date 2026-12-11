@@ -265,6 +265,9 @@ share/man/man8/auto-physmem.8.gz
 share/man/man8/auto-pkg-branch.8.gz
 share/man/man8/auto-pkg-latest.8.gz
 share/man/man8/auto-pkgsrc-branch.8.gz
+share/man/man8/auto-pkgsrc-clean.8.gz
+share/man/man8/auto-pkgsrc-delete-all.8.gz
+share/man/man8/auto-pkgsrc-dir.8.gz
 share/man/man8/auto-pkgsrc-non-removable.8.gz
 share/man/man8/auto-ports-checkout.8.gz
 share/man/man8/auto-ports-wip-checkout.8.gz
