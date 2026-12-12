@@ -7,7 +7,6 @@ bin/auto-dreckly-dir
 bin/auto-dreckly-make
 bin/auto-dreckly-non-removable
 bin/auto-dreckly-prefix
-bin/auto-dreckly-remote-x11
 bin/auto-dreckly-setup
 bin/auto-dreckly-update
 bin/auto-fastest-mirror
@@ -35,7 +34,6 @@ bin/auto-pkgsrc-dir
 bin/auto-pkgsrc-make
 bin/auto-pkgsrc-non-removable
 bin/auto-pkgsrc-prefix
-bin/auto-pkgsrc-remote-x11
 bin/auto-pkgsrc-setup
 bin/auto-pkgsrc-update
 bin/auto-pkgsrc-wip-checkout
@@ -202,6 +200,7 @@ share/man/man8/auto-devd-mount-setup.8.gz
 share/man/man8/auto-disable-host-key-prompt.8.gz
 share/man/man8/auto-disable-service.8.gz
 share/man/man8/auto-disable-tcp-timestamps.8.gz
+share/man/man8/auto-dreckly-clean.8.gz
 share/man/man8/auto-dreckly-setup.8.gz
 share/man/man8/auto-enable-autologout.8.gz
 share/man/man8/auto-enable-passwdqc.8.gz
@@ -268,7 +267,9 @@ share/man/man8/auto-pkgsrc-branch.8.gz
 share/man/man8/auto-pkgsrc-clean.8.gz
 share/man/man8/auto-pkgsrc-delete-all.8.gz
 share/man/man8/auto-pkgsrc-dir.8.gz
+share/man/man8/auto-pkgsrc-make.8.gz
 share/man/man8/auto-pkgsrc-non-removable.8.gz
+share/man/man8/auto-pkgsrc-prefix.8.gz
 share/man/man8/auto-ports-checkout.8.gz
 share/man/man8/auto-ports-wip-checkout.8.gz
 share/man/man8/auto-power-manager.8.gz
