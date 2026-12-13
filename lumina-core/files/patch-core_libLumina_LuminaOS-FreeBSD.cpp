@@ -1,4 +1,4 @@
---- core/libLumina/LuminaOS-FreeBSD.cpp.orig	2026-11-28 00:23:02 UTC
+--- core/libLumina/LuminaOS-FreeBSD.cpp.orig	2026-12-13 18:36:06 UTC
 +++ core/libLumina/LuminaOS-FreeBSD.cpp
 @@ -9,6 +9,7 @@
  #include <unistd.h>
@@ -30,8 +30,8 @@
 +      // Multiple lines are joined, separated by '='
 +      QString info = LUtils::getCmdOutput("mixer -o vol").join("=").simplified();
 +      if(!info.isEmpty()){
-+        int L = info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0;
-+        int R = info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0;
++        int L = qRound(info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0);
++        int R = qRound(info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0);
 +#endif
 +
 +
@@ -64,8 +64,8 @@
 +      // Multiple lines are joined, separated by '='
 +      QString info = LUtils::getCmdOutput("mixer -o vol").join("=").simplified();
 +      if(!info.isEmpty()){
-+        int L = info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0;
-+        int R = info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0;
++        int L = qRound(info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0);
++        int R = qRound(info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0);
 +#endif
        int diff = L-R;
        if((percent == L) && (L==R)){ return; } //already set to that volume
@@ -108,8 +108,8 @@
 +      // Multiple lines are joined, separated by '='
 +      QString info = LUtils::getCmdOutput("mixer -o vol").join("=").simplified();
 +      if(!info.isEmpty()){
-+        int L = info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0;
-+        int R = info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0;
++        int L = qRound(info.section(QRegularExpression("[=:]"),1,1).toDouble() * 100.0);
++        int R = qRound(info.section(QRegularExpression("[=:]"),2,2).toDouble() * 100.0);
 +#endif
        //Check bounds
        if(L<0){L=0;}else if(L>100){L=100;}
