@@ -20,6 +20,7 @@ sbin/port-show-dependents
 sbin/port-which
 share/man/man1/port-check.1.gz
 share/man/man1/port-create.1.gz
+share/man/man1/port-dev.1.gz
 share/man/man1/port-diff.1.gz
 share/man/man1/port-grep.1.gz
 share/man/man1/port-install-build-deps.1.gz
