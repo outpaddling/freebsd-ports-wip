@@ -26,6 +26,8 @@ share/man/man1/port-diff.1.gz
 share/man/man1/port-grep.1.gz
 share/man/man1/port-install-build-deps.1.gz
 share/man/man1/port-install-deps.1.gz
+share/man/man1/port-list.1.gz
+share/man/man1/port-mfh.1.gz
 share/man/man1/port-mkpatch.1.gz
 share/man/man1/port-patch-edit.1.gz
 share/man/man1/port-reinstall.1.gz
