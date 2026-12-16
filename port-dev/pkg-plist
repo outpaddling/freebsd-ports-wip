@@ -30,6 +30,7 @@ share/man/man1/port-list.1.gz
 share/man/man1/port-mfh.1.gz
 share/man/man1/port-mkpatch.1.gz
 share/man/man1/port-patch-edit.1.gz
+share/man/man1/port-poudriere-setup.1.gz
 share/man/man1/port-reinstall.1.gz
 share/man/man1/port-remake.1.gz
 share/man/man1/port-restage.1.gz
