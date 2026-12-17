@@ -10,6 +10,12 @@ LICENSE=	BSD3CLAUSE
 LICENSE_FILE=	${WRKSRC}/../LICENSE
 
 BUILD_DEPENDS=	kf6-extra-cmake-modules>=6.31.0:devel/kf6-extra-cmake-modules
+LIB_DEPENDS+=	libxcb-ewmh.so:x11/xcb-util-wm \
+		libxcb-icccm.so:x11/xcb-util-wm \
+		libxcb-image.so:x11/xcb-util-image \
+		libxcb-util.so:x11/xcb-util \
+		libXcursor.so:x11/libXcursor \
+		libxkbcommon.so:x11/libxkbcommon
 RUN_DEPENDS=	fluxbox>=0:x11-wm/fluxbox \
 		fluxbox-tenr-styles-pack>=0:x11-themes/fluxbox-tenr-styles-pack \
 		xbrightness>=0:x11/xbrightness \
@@ -17,12 +23,6 @@ RUN_DEPENDS=	fluxbox>=0:x11-wm/fluxbox \
 		xrandr>=0:x11/xrandr \
 		numlockx>=0:x11/numlockx \
 		${LOCALBASE}/share/icons/La-Capitaine/index.theme:x11-themes/la-capitaine-icon-theme
-LIB_DEPENDS+=	libxcb-ewmh.so:x11/xcb-util-wm \
-		libxcb-icccm.so:x11/xcb-util-wm \
-		libxcb-image.so:x11/xcb-util-image \
-		libxcb-util.so:x11/xcb-util \
-		libXcursor.so:x11/libXcursor \
-		libxkbcommon.so:x11/libxkbcommon
 
 USES=		cmake compiler:c++11-lang desktop-file-utils gettext gl qt:6 xorg
 USE_GL=		gl
