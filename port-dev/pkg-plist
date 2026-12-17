@@ -33,6 +33,8 @@ share/man/man1/port-patch-edit.1.gz
 share/man/man1/port-poudriere-pkg.1.gz
 share/man/man1/port-poudriere-setup.1.gz
 share/man/man1/port-poudriere-test.1.gz
+share/man/man1/port-poudriere-update.1.gz
+share/man/man1/port-push-commits.1.gz
 share/man/man1/port-reinstall.1.gz
 share/man/man1/port-remake.1.gz
 share/man/man1/port-restage.1.gz
