@@ -1,8 +1,8 @@
-Bourne shell scripts for:
+Port-dev provides a set of scripts to facilitate FreeBSD ports
+development.  This includes creating new ports, generating patches,
+testing, listing and installing dependencies using binary packages,
+committting finished ports, searching the ports tree, and installing
+and running poudriere.
 
-1. Creating, updating, and testing FreeBSD ports, as well as
-   generating new patches.
-2. Grepping files in the ports tree
-3. Listing existing ports by glob pattern
-4. Committing and merging from head to quarterly
-5. Configuring and running poudriere for port testing
+The main goals are to simplify procedures for common ports developemt
+tasks, to reduce user errors, and improve consistency.
