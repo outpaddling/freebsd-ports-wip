@@ -1,3 +1,11 @@
+include/twintk-common.h
+include/twintk-image-protos.h
+include/twintk-mouse-protos.h
+include/twintk-panel-protos.h
+include/twintk-panel.h
+include/twintk-terminal-protos.h
+include/twintk-win-protos.h
+include/twintk-win.h
 include/twintk.h
 include/twintk_image.h
 include/twintk_mouse.h
