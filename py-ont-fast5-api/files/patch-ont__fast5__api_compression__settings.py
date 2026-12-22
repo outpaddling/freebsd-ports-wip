@@ -2,6 +2,7 @@ Find the vbz_plugin directory next to the module instead of through
 pkg_resources, which needs setuptools at run time and is gone in
 setuptools 82. os is imported at module level, since a local import
 in the fallback branch would make it unbound on the first line.
+Upstream: https://github.com/nanoporetech/ont_fast5_api/pull/87
 
 --- ont_fast5_api/compression_settings.py.orig	2024-02-27 14:58:22 UTC
 +++ ont_fast5_api/compression_settings.py

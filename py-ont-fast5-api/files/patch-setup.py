@@ -1,3 +1,5 @@
+Do not install the test directory as a top-level "test" package.
+
 --- setup.py.orig	2024-02-27 14:58:22 UTC
 +++ setup.py
 @@ -36,7 +36,7 @@
