@@ -1,0 +1,7 @@
+TIMESTAMP = 1797950684
+SHA256 (cdm-06395a2863cb1ebdb47617a995b73f95c14fe120.tar.gz) = 6b64bae344abc37c4d5db0fa83766224a4520ddfcc6eaffb87668bd6165672ef
+SIZE (cdm-06395a2863cb1ebdb47617a995b73f95c14fe120.tar.gz) = 14936
+SHA256 (shkhln-foreign-cdm-20260906-14-g266abb2_GH0.tar.gz) = aab9c2215b8e0e0ca3f929f15a8fd70eb534cd60b37e8f09dd3c71ef55b60457
+SIZE (shkhln-foreign-cdm-20260906-14-g266abb2_GH0.tar.gz) = 18115
+SHA256 (capnproto-capnproto-d135c9ca5e15219eaf131dfce1a41afdbaea9aab_GH0.tar.gz) = 667d629aa8c0ed1c57bd8b354cc05cb55a17f7daa193a4ce856388965a1b6de2
+SIZE (capnproto-capnproto-d135c9ca5e15219eaf131dfce1a41afdbaea9aab_GH0.tar.gz) = 2421639
