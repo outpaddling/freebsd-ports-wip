@@ -1,0 +1,11 @@
+--- core/lumina-desktop/panel-plugins/alarm/mainwindow.ui.orig	2026-12-23 13:09:56 UTC
++++ core/lumina-desktop/panel-plugins/alarm/mainwindow.ui
+@@ -72,7 +72,7 @@
+     <item>
+      <widget class="QDateTimeEdit" name="alarmDateTime">
+       <property name="displayFormat">
+-       <string>d MMM yyyy hh:mm:ss:AP</string>
++       <string>yyyy-MM-dd hh:mm:ss:AP</string>
+       </property>
+      </widget>
+     </item>
