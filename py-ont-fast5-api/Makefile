@@ -14,9 +14,9 @@ LICENSE_FILE=	${WRKSRC}/LICENSE.md
 
 BUILD_DEPENDS=	${PY_SETUPTOOLS} \
 		${PYTHON_PKGNAMEPREFIX}wheel>0:devel/py-wheel@${PY_FLAVOR}
-LIB_DEPENDS=	libvbz_hdf_plugin.so:archivers/vbz-compression
-RUN_DEPENDS=	${PYTHON_PKGNAMEPREFIX}numpy>=1.16:math/py-numpy@${PY_FLAVOR} \
+RUN_DEPENDS=	${LOCALBASE}/hdf5/lib/plugin/libvbz_hdf_plugin.so:archivers/vbz-compression \
 		${PYTHON_PKGNAMEPREFIX}h5py>=3:science/py-h5py@${PY_FLAVOR} \
+		${PYTHON_PKGNAMEPREFIX}numpy>=1.16:math/py-numpy@${PY_FLAVOR} \
 		${PYTHON_PKGNAMEPREFIX}packaging>0:devel/py-packaging@${PY_FLAVOR} \
 		${PYTHON_PKGNAMEPREFIX}progressbar>=2.3.1:misc/py-progressbar@${PY_FLAVOR}
 
@@ -31,6 +31,8 @@ NO_ARCH=	yes
 
 post-patch:
 	${RM} ${WRKSRC}/ont_fast5_api/vbz_plugin/*
+	@${REINPLACE_CMD} -e "s|^\(    plugin_path = \).*|\1'${LOCALBASE}/hdf5/lib/plugin'|" \
+		${WRKSRC}/ont_fast5_api/compression_settings.py
 
 pre-configure:
 	@${REINPLACE_CMD} -e 's|progressbar33|progressbar|g' \
