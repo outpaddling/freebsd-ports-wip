@@ -1,14 +1,5 @@
 --- core-utils/lcc/session/MainWindow.cpp.orig	2026-12-15 13:53:05 UTC
 +++ core-utils/lcc/session/MainWindow.cpp
-@@ -35,7 +35,7 @@ void MainWindow::LoadSettings(){
-     
-     //Display formats for panel clock
-     ui->combo_session_datetimeorder->clear();
--    ui->combo_session_datetimeorder->addItem( tr("Time (Date as tooltip)"), "timeonly");
-+    ui->combo_session_datetimeorder->addItem( tr("Time (Date as tooltip)"), "datetime");
-     ui->combo_session_datetimeorder->addItem( tr("Date (Time as tooltip)"), "dateonly");
-     ui->combo_session_datetimeorder->addItem( tr("Time first then Date"), "timedate");
-     ui->combo_session_datetimeorder->addItem( tr("Date first then Time"), "datetime");
 @@ -44,12 +44,12 @@ void MainWindow::LoadSettings(){
      ui->check_session_numlock->setChecked( sessionsettings.value("EnableNumlock", true).toBool() );
      ui->check_session_playloginaudio->setChecked( sessionsettings.value("PlayStartupAudio",true).toBool() );
