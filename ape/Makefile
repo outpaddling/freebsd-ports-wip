@@ -1,6 +1,6 @@
 PORTNAME=	APE
-DISTVERSION=	3.5.3-196
-DISTVERSIONSUFFIX=	-g14ce854
+DISTVERSION=	3.5.3-197
+DISTVERSIONSUFFIX=	-gbdcc929
 CATEGORIES=	wip editors
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -13,9 +13,9 @@ LICENSE_FILE=	${WRKSRC}/LICENSE
 # libtwintk is both a build and run depend.  Ape requires the library and
 # headers to build, and libtwintk's terminfo database to run.
 BUILD_DEPENDS=	libpare>=1.1.1:wip/libpare \
-		twintk>=0.9.4.54:wip/twintk
+		twintk>=0.9.4.56:wip/twintk
 LIB_DEPENDS=	libxtend.so:wip/libxtend
-RUN_DEPENDS=	twintk>=0.9.4.54:wip/twintk \
+RUN_DEPENDS=	twintk>=0.9.4.56:wip/twintk \
 		webbrowser:wip/webbrowser \
 		docviewer:wip/docviewer
 
