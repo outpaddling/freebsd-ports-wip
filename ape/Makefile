@@ -13,9 +13,9 @@ LICENSE_FILE=	${WRKSRC}/LICENSE
 # libtwintk is both a build and run depend.  Ape requires the library and
 # headers to build, and libtwintk's terminfo database to run.
 BUILD_DEPENDS=	libpare>=1.1.1:wip/libpare \
-		twintk>=0.9.4.52:wip/twintk
+		twintk>=0.9.4.54:wip/twintk
 LIB_DEPENDS=	libxtend.so:wip/libxtend
-RUN_DEPENDS=	twintk>=0.9.4.50:wip/twintk \
+RUN_DEPENDS=	twintk>=0.9.4.54:wip/twintk \
 		webbrowser:wip/webbrowser \
 		docviewer:wip/docviewer
 
