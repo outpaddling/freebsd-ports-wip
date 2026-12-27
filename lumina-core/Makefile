@@ -35,7 +35,7 @@ USE_QT=		5compat base declarative imageformats multimedia svg tools:build transl
 # imageformats multimedia network svg widgets x11extras
 USE_GITHUB=	yes
 GH_ACCOUNT=	lumina-desktop
-GH_PROJECT=	lumina
+GH_PROJECT=	lumina-x11
 
 OPTIONS_DEFINE=		MULTIMEDIA
 OPTIONS_DEFAULT=	MULTIMEDIA
