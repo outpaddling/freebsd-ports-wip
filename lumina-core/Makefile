@@ -1,5 +1,6 @@
 PORTNAME=	lumina-core
 DISTVERSION=	${LUMINA_VERSION}
+PORTREVISION=	1
 CATEGORIES=	wip x11
 
 MAINTAINER=	jwb@FreeBSD.org
@@ -46,7 +47,9 @@ MULTIMEDIA_USES=	gstreamer
 MULTIMEDIA_USE=		GSTREAMER=core
 
 # FIXME: Can we build from src-qt6/core, like the Qt5 port?
-WRKSRC_SUBDIR=	src-qt6
+# WRKSRC_SUBDIR=	src-qt6
+# Temporary hack
+WRKSRC=		${WRKDIR}/lumina-1.6.2-251-g58bed178/src-qt6
 
 CONFIGURE_ENV+=	DESTDIR=${STAGEDIR}
 WITH_DEBUG=	yes
